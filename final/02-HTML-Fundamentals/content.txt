@@ -1,0 +1,34 @@
+📘 The Code Book
+
+Web ki Basic Language: HTML
+
+Posted by Anjali Rai on Monday, June 21st 2027
+
+Modern websites and web applications anni three fundamental technologies: HTML, CSS and JavaScript tho build chestaru. Ive web languages.
+
+Ee post lo HTML paina focus chedam. HTML ante enti and enduku nerchukovali anedi chuddam.
+
+HTML ante enti?
+
+HTML full form Hyper Text Markup Language. Idhi oka webpage content ni structure chesi describe cheyadaniki web developers use chese oka markup language (idhi oka programming language kaadu).
+
+Content describe cheyadaniki HTML lo konni elements untay: paragraphs, links, headings, images, video, etc. Web browsers HTML ni ardham chesukuni, HTML code ni websites ga render chestayi.
+
+HTML lo, okokka element 3 parts tho create chestam:
+
+Opening tag
+Closing tag
+Actual element
+Meeru inka ikkada nerchukovachu.
+
+HTML enduku nerchukovali?
+
+Fundamental language of the web ni nerchukovadaniki chala reasons unnayi. Andulo 5 chuddam:
+
+Fundamental web dev language ni use cheyagalagataniki
+Worpress or Wix lanti tools paina depend avvakunda, sonthamga custom websites create cheyadaniki
+Web applications tayaru cheyataniki
+Friends ni impress cheyataniki
+Saradaga oka hobby la enjoy cheyataniki 😃
+
+Meeru entho kontha kottaga nerchukunnaru ani bhaavistunnanu. Malli kaluddam!
